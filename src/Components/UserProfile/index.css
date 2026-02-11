@@ -2,17 +2,21 @@
   display: flex;
   align-items: center;
   border-radius: 12px;
-  margin-bottom: 30px;
+  padding: 10px 20px;  /* add some padding */
+  border: 1px solid #ccc; /* optional border for visibility */
+  background-color: #f9f9f9; /* optional background */
+  width: 300px; /* fixed width so all cards align nicely */
 }
 
-.avatar {
+.profile-pic {
   width: 48px;
   height: 48px;
-  border-radius: 24px;
+  border-radius: 50%;
 }
 
 .user-details-container {
   margin-left: 12px;
+  text-align: left; /* keep name and role aligned left */
 }
 
 .user-name {
@@ -20,13 +24,25 @@
   color: #12022f;
   font-family: 'Roboto';
   font-weight: bold;
-  margin-top: 0px;
-  margin-bottom: 8px;
+  margin: 0 0 8px 0;
 }
 
 .user-designation {
   font-family: 'Roboto';
   font-size: 14px;
   color: #594d6d;
-  margin: 0px;
+  margin: 0;
 }
+
+.delete-button { 
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin-left: auto; 
+  width: 10px;
+  height: 10px;
+  } 
+ .delete-img{
+  width: 10px;
+  height: 10px;
+ }

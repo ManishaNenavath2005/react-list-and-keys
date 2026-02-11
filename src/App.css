@@ -1,8 +1,9 @@
-.list-container {
+.app-container {
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
+  flex-direction: column; /* stack title and list vertically */
+  justify-content: center; /* center vertically */
+  align-items: center;     /* center horizontally */
+  height: 100vh;           /* full viewport height */
 }
 
 .title {
@@ -10,4 +11,22 @@
   font-size: 32px;
   color: #183b56;
   margin-bottom: 30px;
+}
+
+.list-container {
+  list-style: none;     /* remove bullets */
+  padding: 0;
+  margin: 10px;
+  display: flex;
+  flex-direction: column; 
+  align-items: center;    /* center horizontally */
+  gap: 20px;              
+}
+
+.search-input{
+  width: 300px;
+  margin-bottom: 10px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
 }
